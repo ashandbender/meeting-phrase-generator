@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="color-scheme" content="dark only">
+<title>Meeting Phrase Generator</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<button id="stage" class="stage" type="button" aria-label="Show another meeting phrase">
+  <span class="head">
+    <span class="say-this">Say this</span>
+    <span class="commitment"><span class="commitment-word">Commitment</span> <span class="commitment-zero">0%</span></span>
+  </span>
+  <span class="rule" aria-hidden="true"></span>
+  <span class="phrase-wrap"><span id="phrase" class="phrase"></span></span>
+  <span class="version" aria-hidden="true">v4</span>
+</button>
+<script src="app.js"></script>
+</body>
+</html>

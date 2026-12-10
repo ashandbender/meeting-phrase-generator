@@ -1,0 +1,138 @@
+/* Meeting Phrase Generator — dark-only, true black, Charm-first. */
+:root { color-scheme: dark only; }
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+  color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Fixed 480x480 stage, centred, scaled by JS fit() to the viewport. */
+.stage {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: 480px;
+  height: 480px;
+  transform: translate(-50%, -50%);
+  transform-origin: center center;
+  margin: 0;
+  padding: 76px 48px 48px;
+  border: 0;
+  background: #000;
+  color: #fff;
+  font-family: inherit;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.stage:focus-visible {
+  outline: 3px solid #f5c518;
+  outline-offset: -12px;
+}
+
+.head {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 14px;
+}
+
+.say-this {
+  color: #f5c518;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.commitment {
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.commitment-word {
+  color: #9a9aa3;
+  font-weight: 600;
+  letter-spacing: .08em;
+}
+
+.commitment-zero {
+  color: #fff;
+  font-weight: 700;
+}
+
+.rule {
+  width: 44px;
+  height: 4px;
+  border-radius: 2px;
+  background: #f5c518;
+  margin-top: 26px;
+  flex: none;
+}
+
+.phrase-wrap {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+}
+
+.phrase {
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+  text-align: center;
+}
+
+.phrase.shuffling {
+  color: #9a9aa3;
+}
+
+.phrase.land {
+  animation: land .32s cubic-bezier(.2, 1.4, .4, 1) both;
+}
+
+@keyframes land {
+  from {
+    transform: translateY(14px) scale(.97);
+    opacity: 0;
+    filter: blur(6px);
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+.version {
+  position: absolute;
+  right: 48px;
+  bottom: 26px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #9a9aa3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .phrase.land {
+    animation: none;
+  }
+}
