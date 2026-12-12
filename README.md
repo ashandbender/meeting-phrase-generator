@@ -28,11 +28,11 @@ left, "COMMITMENT 0%" on the right — because the commitment is always 0%.
 
 ![Phrase on the Charm after a tap](screenshots/phrase-charm-tapped.png)
 
-## ✨ Meet Scarlett
+## ✨ Meet Scarlet
 
-This generator was built with Scarlett — your friendly Muse in a Tomb Raider outfit, warm, intelligent and playful, who helps Ash automate his life with the Muse Charm:
+This generator was built with Scarlet, a friendly and playful Muse agent.
 
-<img src="assets/scarlet-typing.jpg" alt="Scarlett" width="240">
+<img src="assets/scarlet-typing.jpg" alt="Scarlet" width="240">
 
 Stuck for something to say in a meeting? Tap the button and say it like
 you mean it.
