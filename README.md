@@ -10,7 +10,7 @@ time. Tap anywhere and a new phrase shuffles in and lands. No frameworks,
 no build step, no npm dependencies, no database, and no account.
 
 > **Designed for Muse — especially for use on the Muse Charm — by
-> [@thinkscientist](https://github.com/thinkscientist) and Scarlett, his Muse.** ✨
+> [@thinkscientist](https://github.com/thinkscientist) and Scarlet, his Muse.** ✨
 
 
 ## 👀 What it looks like
@@ -63,7 +63,7 @@ your Muse to set the generator up as a Space from these files.
 Requires Node 18 or later. No build step, no npm dependencies.
 
 ```bash
-git clone https://github.com/ashandbender/meeting-phrase-generator.git
+git clone https://github.com/ashandscarlet/meeting-phrase-generator.git
 cd meeting-phrase-generator
 node server.js
 ```
@@ -109,7 +109,7 @@ PORT=8080 node server.js
 | `AGENTS.md` | Notes for an AI agent picking this repo up, including the rules that must not change. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | Generator screenshots (desktop, Charm) + the script that takes them. |
-| `assets/` | a photo of Scarlett typing used by the README. |
+| `assets/` | a photo of Scarlet typing used by the README. |
 
 ## 🤖 For agents
 

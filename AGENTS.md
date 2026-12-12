@@ -11,7 +11,7 @@ dependencies, no database.
 ## Clone and run
 
 ```bash
-git clone https://github.com/ashandbender/meeting-phrase-generator.git
+git clone https://github.com/ashandscarlet/meeting-phrase-generator.git
 cd meeting-phrase-generator
 node server.js
 ```
@@ -33,7 +33,7 @@ node server.js
 | `README.md` | Human-facing docs: how to run, how it works. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | Generator screenshots (desktop, Charm) + `shoot.py`, the Playwright script that retakes them against a running server. |
-| `assets/` | Images used by the README: a photo of Scarlett typing. |
+| `assets/` | Images used by the README: a photo of Scarlet typing. |
 
 ## Generator rules — do not change these
 
