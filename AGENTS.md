@@ -33,7 +33,7 @@ node server.js
 | `README.md` | Human-facing docs: how to run, how it works. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | Generator screenshots (desktop, Charm) + `shoot.py`, the Playwright script that retakes them against a running server. |
-| `assets/` | Images used by the README: Bender artwork and the Ash & Bender portrait. |
+| `assets/` | Images used by the README: a photo of Scarlett typing. |
 
 ## Generator rules — do not change these
 

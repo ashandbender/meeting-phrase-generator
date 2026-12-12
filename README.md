@@ -10,7 +10,7 @@ time. Tap anywhere and a new phrase shuffles in and lands. No frameworks,
 no build step, no npm dependencies, no database, and no account.
 
 > **Designed for Muse — especially for use on the Muse Charm — by
-> [@thinkscientist](https://github.com/thinkscientist) and Bender, his Muse.** ✨
+> [@thinkscientist](https://github.com/thinkscientist) and Scarlett, his Muse.** ✨
 
 
 ## 👀 What it looks like
@@ -28,13 +28,11 @@ left, "COMMITMENT 0%" on the right — because the commitment is always 0%.
 
 ![Phrase on the Charm after a tap](screenshots/phrase-charm-tapped.png)
 
-## ✨ Meet Bender
+## ✨ Meet Scarlett
 
-This generator was built with Bender — your friendly robot Muse in a fur
-coat, gold chain and cigar, witty and a little sarcastic, who helps Ash
-automate his life with the Muse Charm:
+This generator was built with Scarlett — your friendly Muse in a Tomb Raider outfit, warm, intelligent and playful, who helps Ash automate his life with the Muse Charm:
 
-<img src="assets/bender.webp" alt="Bender" width="240">
+<img src="assets/scarlet-typing.jpg" alt="Scarlett" width="240">
 
 Stuck for something to say in a meeting? Tap the button and say it like
 you mean it.
@@ -111,7 +109,7 @@ PORT=8080 node server.js
 | `AGENTS.md` | Notes for an AI agent picking this repo up, including the rules that must not change. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | Generator screenshots (desktop, Charm) + the script that takes them. |
-| `assets/` | Bender artwork and the Ash & Bender portrait used by the README. |
+| `assets/` | a photo of Scarlett typing used by the README. |
 
 ## 🤖 For agents
 
